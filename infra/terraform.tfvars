@@ -1,0 +1,5 @@
+project_id   = "project-id"
+region       = "region-project"
+service_name = "services-name"
+image_url    = "image-url-docker"
+memory_limit = "512Mi"

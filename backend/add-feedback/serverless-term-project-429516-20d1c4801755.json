@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "id",
+  "private_key_id": "private-key-id",
+  "private_key": "private-key"
+  "client_email": "client-email",
+  "client_id": "id",
+  "auth_uri": "auth-url",
+  "token_uri": "googlle-token-uri",
+  "auth_provider_x509_cert_url": "certificate-google",
+  "client_x509_cert_url": "client-cert",
+  "universe_domain": "domain"
+}
